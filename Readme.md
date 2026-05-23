@@ -1,0 +1,3 @@
+Agregué los atributos self.vel_x y self.vel_y para manejar el movimiento del cuadrado en horizontal y vertical. Con estos valores decidí qué tan rápido se mueve y hacia qué dirección va.
+
+La lógica del rebote la hice dentro de desplazar_rebotar(). En cada fotograma actualizo la posición del cuadrado sumando las velocidades a x y y. Después reviso si toca algún borde de la ventana y, cuando eso pasa, multiplico la velocidad por -1 para cambiar automáticamente la dirección y lograr el efecto de rebote infinito.
